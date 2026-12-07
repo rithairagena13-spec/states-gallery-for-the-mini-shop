@@ -1,42 +1,37 @@
-# Week 9 Day 2 – States Gallery
+@'
+# Week 9 Day 2 â€“ States Gallery
 
 ## Loading States
-- [ ] Initial product grid skeleton
-- [ ] Delayed loading indicator
-- [ ] Product details skeleton
 
-## Error States
-- [ ] Product loading error
-- [ ] Offline error
-- [ ] HTTP 500 error
-- [ ] Application-level error boundary
-- [ ] Reviews widget error boundary
+### Product Loading
+![Product loading](screenshots/loading.png)
 
-## Empty States
-- [ ] Empty cart
-- [ ] No search results
-- [ ] All orders delivered
+## Successful State
+
+### Products Loaded
+![Products loaded](screenshots/success.png)
 
 ## Refreshing State
-- [ ] Previous products remain visible while new products load
 
-## Accessibility
-- [ ] Loading announcements use aria-live
-- [ ] Error messages use role="alert"
-- [ ] Controls have accessible labels
+![Refreshing products](screenshots/refreshing.png)
 
-## Screenshots
-Save screenshots in the screenshots/ folder and insert them below.
+## Error States
 
-### Product Grid Loading
-### Product Details Loading
-### Refreshing Products
-### Product Error
 ### Offline Error
-### HTTP 500 Error
-### Application Error Boundary
-### Reviews Error Boundary
-### Empty Cart
-### No Search Results
-### All Orders Delivered
+![Offline error](screenshots/offline.png)
 
+## Empty States
+
+### Empty States
+![Empty states](screenshots/empty-states.png)
+
+### No Search Results
+![No search results](screenshots/no-results.png)
+
+## Additional Screenshots Needed
+
+- Product details skeleton
+- HTTP 500 error
+- Application error boundary
+- Reviews error boundary
+'@ | Set-Content STATES.md
