@@ -17,7 +17,7 @@ export default function App() {
 
   return (
     <main className="min-h-screen bg-[#F8F7F4]">
-      <header className="bg-[#292524] px-6 py-10 text-white">
+      <header className="bg-[#78716C] px-6 py-10 text-white">
         <div className="mx-auto max-w-7xl">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#78716C]">Week 9 · Day 2</p>
           <h1 className="mt-2 text-4xl font-bold">States Gallery</h1>
@@ -101,5 +101,6 @@ export default function App() {
     </main>
   );
 }
+
 
 
