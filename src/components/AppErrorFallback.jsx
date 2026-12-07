@@ -8,7 +8,7 @@ export default function AppErrorFallback({ resetErrorBoundary }) {
         </p>
         <button
           onClick={resetErrorBoundary}
-          className="mt-6 rounded-lg bg-[#78716C] px-5 py-3 font-semibold text-white"
+          className="mt-6 rounded-lg bg-[#38BDF8] px-5 py-3 font-semibold text-[#292524]"
         >
           Try again
         </button>
@@ -16,4 +16,5 @@ export default function AppErrorFallback({ resetErrorBoundary }) {
     </main>
   );
 }
+
 
