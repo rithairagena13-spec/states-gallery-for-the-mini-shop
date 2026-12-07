@@ -19,7 +19,7 @@ export default function ProductCard({ product, onClick }) {
           <span className="font-bold text-[#292524]">
             ${product.price}
           </span>
-          <span className="flex items-center gap-1 text-sm text-amber-600">
+          <span className="flex items-center gap-1 text-sm text-[#78716C]">
             <Star size={15} fill="currentColor" />
             {product.rating}
           </span>
@@ -28,5 +28,6 @@ export default function ProductCard({ product, onClick }) {
     </button>
   );
 }
+
 
 
