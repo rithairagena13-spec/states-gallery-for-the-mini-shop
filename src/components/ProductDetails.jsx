@@ -26,7 +26,7 @@ export default function ProductDetails({ product, onClose }) {
         />
 
         <div className="space-y-4">
-          <p className="text-sm font-semibold uppercase text-[#A77B36]">
+          <p className="text-sm font-semibold uppercase text-[#78716C]">
             {product.category}
           </p>
           <h2 id="product-title" className="text-2xl font-bold text-[#292524]">
@@ -49,4 +49,5 @@ export default function ProductDetails({ product, onClose }) {
     </div>
   );
 }
+
 

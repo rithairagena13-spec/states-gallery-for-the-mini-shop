@@ -12,3 +12,4 @@ export default function ProductGridSkeleton({ count = 8 }) {
     </div>
   );
 }
+
