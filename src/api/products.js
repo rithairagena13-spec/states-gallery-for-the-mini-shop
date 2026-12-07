@@ -10,7 +10,10 @@ async function request(endpoint, signal) {
   return response.json();
 }
 
-export function fetchProducts({ category = "all", search = "", limit = 12 } = {}, signal) {
+export async function fetchProducts(
+  { category = "all", search = "", limit = 12 } = {},
+  signal,
+) {
   let endpoint = "/products";
 
   if (search.trim()) {
@@ -19,7 +22,15 @@ export function fetchProducts({ category = "all", search = "", limit = 12 } = {}
     endpoint = `/products/category/${encodeURIComponent(category)}`;
   }
 
-  return request(`${endpoint}${endpoint.includes("?") ? "&" : "?"}limit=${limit}`, signal);
+  const data = await request(
+    `${endpoint}${endpoint.includes("?") ? "&" : "?"}limit=${limit}`,
+    signal,
+  );
+
+  return {
+    ...data,
+    products: [...data.products].reverse(),
+  };
 }
 
 export function fetchCategories(signal) {
