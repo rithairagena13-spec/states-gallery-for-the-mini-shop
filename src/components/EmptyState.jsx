@@ -23,7 +23,7 @@ export default function EmptyState({ type = "search" }) {
   const Icon = state.icon;
 
   return (
-    <div className="rounded-2xl border border-dashed border-[#D6D3D1] bg-white p-10 text-center">
+    <div className="rounded-2xl border border-dashed border-[#E7E5E4] bg-white p-10 text-center">
       <Icon className="mx-auto mb-4 text-[#78716C]" size={42} />
       <h3 className="text-xl font-bold text-[#292524]">{state.title}</h3>
       <p className="mx-auto mt-2 max-w-md text-sm text-gray-500">
@@ -32,5 +32,6 @@ export default function EmptyState({ type = "search" }) {
     </div>
   );
 }
+
 
 
