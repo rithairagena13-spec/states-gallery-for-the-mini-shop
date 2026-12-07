@@ -103,6 +103,16 @@ export default function App() {
   onReset={() => {}}
 >
   <Reviews />
+  <section className="mt-12 space-y-6">
+  <h2 className="text-2xl font-bold text-[#292524]">
+    More Empty States
+  </h2>
+
+  <div className="grid gap-6 md:grid-cols-2">
+    <EmptyState type="cart" />
+    <EmptyState type="done" />
+  </div>
+</section>
 </ErrorBoundary>
       </footer>
 
