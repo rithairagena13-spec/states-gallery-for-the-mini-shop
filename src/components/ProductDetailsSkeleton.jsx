@@ -1,0 +1,15 @@
+export default function ProductDetailsSkeleton() {
+  return (
+    <div className="animate-pulse space-y-6 rounded-2xl bg-white p-6">
+      <div className="h-72 rounded-xl bg-[#EDE4DF]" />
+      <div className="h-6 w-2/3 rounded bg-[#EDE4DF]" />
+      <div className="h-4 w-1/3 rounded bg-[#EDE4DF]" />
+      <div className="space-y-2">
+        <div className="h-3 rounded bg-[#EDE4DF]" />
+        <div className="h-3 w-5/6 rounded bg-[#EDE4DF]" />
+        <div className="h-3 w-4/6 rounded bg-[#EDE4DF]" />
+      </div>
+      <div className="h-10 w-36 rounded-lg bg-[#EDE4DF]" />
+    </div>
+  );
+}
