@@ -3,8 +3,8 @@
 
 :root {
   font-family: Inter, system-ui, sans-serif;
-  color: #382A2D;
-  background: #FAF4EC;
+  color: #292524;
+  background: #F8F7F4;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -19,3 +19,4 @@ body {
   min-width: 320px;
   min-height: 100vh;
 }
+
