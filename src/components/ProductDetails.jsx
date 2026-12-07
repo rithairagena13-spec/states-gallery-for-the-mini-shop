@@ -22,14 +22,14 @@ export default function ProductDetails({ product, onClose }) {
         <img
           src={product.thumbnail}
           alt={product.title}
-          className="h-64 w-full rounded-xl bg-[#F5EEE9] object-contain p-4"
+          className="h-64 w-full rounded-xl bg-[#F1EFEB] object-contain p-4"
         />
 
         <div className="space-y-4">
-          <p className="text-sm font-semibold uppercase text-[#C16A45]">
+          <p className="text-sm font-semibold uppercase text-[#A77B36]">
             {product.category}
           </p>
-          <h2 id="product-title" className="text-2xl font-bold text-[#542536]">
+          <h2 id="product-title" className="text-2xl font-bold text-[#292524]">
             {product.title}
           </h2>
           <p className="text-gray-600">{product.description}</p>
@@ -40,7 +40,7 @@ export default function ProductDetails({ product, onClose }) {
           </p>
           <button
             onClick={onClose}
-            className="rounded-lg bg-[#542536] px-5 py-3 font-semibold text-white hover:bg-[#3D1928]"
+            className="rounded-lg bg-[#292524] px-5 py-3 font-semibold text-white hover:bg-[#171717]"
           >
             Close details
           </button>
@@ -49,3 +49,4 @@ export default function ProductDetails({ product, onClose }) {
     </div>
   );
 }
+
