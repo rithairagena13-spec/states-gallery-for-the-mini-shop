@@ -1,3 +1,4 @@
+
 const BASE_URL = "https://dummyjson.com";
 
 async function request(endpoint, signal) {
@@ -11,7 +12,7 @@ async function request(endpoint, signal) {
 }
 
 export async function fetchProducts(
-  { category = "all", search = "", limit = 12 } = {},
+  { category = "all", search = "" } = {},
   signal,
 ) {
   let endpoint = "/products";
@@ -22,14 +23,13 @@ export async function fetchProducts(
     endpoint = `/products/category/${encodeURIComponent(category)}`;
   }
 
-  const data = await request(
-    `${endpoint}${endpoint.includes("?") ? "&" : "?"}limit=${limit}`,
-    signal,
-  );
+  const firstPage = await request(`${endpoint}?limit=0`, signal);
+  const allProducts = [...firstPage.products].reverse();
 
   return {
-    ...data,
-    products: [...data.products].reverse(),
+    ...firstPage,
+    products: allProducts.slice(0, 12),
+    total: allProducts.length,
   };
 }
 
