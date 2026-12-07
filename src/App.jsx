@@ -16,12 +16,12 @@ export default function App() {
   const showLoader = useDelayedFlag(status === "loading" || status === "refreshing");
 
   return (
-    <main className="min-h-screen bg-[#FAF4EC]">
-      <header className="bg-[#542536] px-6 py-10 text-white">
+    <main className="min-h-screen bg-[#F8F7F4]">
+      <header className="bg-[#292524] px-6 py-10 text-white">
         <div className="mx-auto max-w-7xl">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#E6A078]">Week 9 · Day 2</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D8B77A]">Week 9 · Day 2</p>
           <h1 className="mt-2 text-4xl font-bold">States Gallery</h1>
-          <p className="mt-2 text-[#F0DDE0]">A mini-shop demonstrating loading, error and empty states.</p>
+          <p className="mt-2 text-[#E7E5E4]">A mini-shop demonstrating loading, error and empty states.</p>
         </div>
       </header>
 
@@ -34,7 +34,7 @@ export default function App() {
               onChange={(event) => setSearch(event.target.value)}
               placeholder="Search products..."
               aria-label="Search products"
-              className="w-full rounded-xl border border-[#E8D9D5] bg-white py-3 pl-12 pr-4 outline-none focus:ring-2 focus:ring-[#C16A45]"
+              className="w-full rounded-xl border border-[#E7E5E4] bg-white py-3 pl-12 pr-4 outline-none focus:ring-2 focus:ring-[#A77B36]"
             />
           </label>
 
@@ -42,7 +42,7 @@ export default function App() {
             value={category}
             onChange={(event) => setCategory(event.target.value)}
             aria-label="Filter by category"
-            className="rounded-xl border border-[#E8D9D5] bg-white px-4 py-3"
+            className="rounded-xl border border-[#E7E5E4] bg-white px-4 py-3"
           >
             <option value="all">All categories</option>
             {categories.map((item) => (
@@ -52,18 +52,18 @@ export default function App() {
         </div>
 
         <div className="mb-6 flex items-center justify-between">
-          <h2 className="text-2xl font-bold text-[#542536]">Our Products</h2>
-          <span className="text-sm text-[#806F72]">{products.length} products</span>
+          <h2 className="text-2xl font-bold text-[#292524]">Our Products</h2>
+          <span className="text-sm text-[#78716C]">{products.length} products</span>
         </div>
 
         {status === "loading" && (
-          showLoader ? <ProductGridSkeleton /> : <p className="py-8 text-center text-[#806F72]">Preparing products...</p>
+          showLoader ? <ProductGridSkeleton /> : <p className="py-8 text-center text-[#78716C]">Preparing products...</p>
         )}
 
         {status === "refreshing" && (
           <div className="relative" aria-busy="true">
             {showLoader && (
-              <div className="mb-3 flex items-center gap-2 text-sm text-[#806F72]" role="status">
+              <div className="mb-3 flex items-center gap-2 text-sm text-[#78716C]" role="status">
                 <LoaderCircle className="animate-spin" size={17} /> Updating products...
               </div>
             )}
@@ -92,7 +92,7 @@ export default function App() {
         </p>
       </section>
 
-      <footer className="border-t border-[#E8D9D5] py-6 text-center text-sm text-[#806F72]">
+      <footer className="border-t border-[#E7E5E4] py-6 text-center text-sm text-[#78716C]">
         <ShoppingBag className="mr-2 inline" size={16} />
         States Gallery · Week 9
       </footer>
@@ -101,3 +101,4 @@ export default function App() {
     </main>
   );
 }
+
