@@ -34,13 +34,13 @@ export default function ProductDetails({ product, onClose }) {
           </h2>
           <p className="text-gray-600">{product.description}</p>
           <p className="text-2xl font-bold">${product.price}</p>
-          <p className="flex items-center gap-2 text-amber-600">
+          <p className="flex items-center gap-2 text-[#78716C]">
             <Star size={18} fill="currentColor" />
             {product.rating} / 5
           </p>
           <button
             onClick={onClose}
-            className="rounded-lg bg-[#292524] px-5 py-3 font-semibold text-white hover:bg-[#171717]"
+            className="rounded-lg bg-[#78716C] px-5 py-3 font-semibold text-white hover:bg-[#171717]"
           >
             Close details
           </button>
@@ -49,5 +49,6 @@ export default function ProductDetails({ product, onClose }) {
     </div>
   );
 }
+
 
 
