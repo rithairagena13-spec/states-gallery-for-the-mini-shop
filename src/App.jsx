@@ -19,7 +19,7 @@ export default function App() {
     <main className="min-h-screen bg-[#F8F7F4]">
       <header className="bg-[#38BDF8] px-6 py-10 text-[#292524]">
         <div className="mx-auto max-w-7xl">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#78716C]">Week 9 · Day 2</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#78716C]">Week 9 ï¿½ Day 2</p>
           <h1 className="mt-2 text-4xl font-bold">States Gallery</h1>
           <p className="mt-2 text-[#E7E5E4]">A mini-shop demonstrating loading, error and empty states.</p>
         </div>
@@ -94,7 +94,7 @@ export default function App() {
 
       <footer className="border-t border-[#E7E5E4] py-6 text-center text-sm text-[#78716C]">
         <ShoppingBag className="mr-2 inline" size={16} />
-        States Gallery · Week 9
+        States Gallery ï¿½ Week 9
       </footer>
 
       <ProductDetails product={selectedProduct} onClose={() => setSelectedProduct(null)} />
