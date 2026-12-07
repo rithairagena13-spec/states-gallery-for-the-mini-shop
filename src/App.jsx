@@ -17,7 +17,7 @@ export default function App() {
 
   return (
     <main className="min-h-screen bg-[#F8F7F4]">
-      <header className="bg-[#78716C] px-6 py-10 text-white">
+      <header className="bg-[#38BDF8] px-6 py-10 text-[#292524]">
         <div className="mx-auto max-w-7xl">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#78716C]">Week 9 · Day 2</p>
           <h1 className="mt-2 text-4xl font-bold">States Gallery</h1>
@@ -34,7 +34,7 @@ export default function App() {
               onChange={(event) => setSearch(event.target.value)}
               placeholder="Search products..."
               aria-label="Search products"
-              className="w-full rounded-xl border border-[#E7E5E4] bg-white py-3 pl-12 pr-4 outline-none focus:ring-2 focus:ring-[#78716C]"
+              className="w-full rounded-xl border border-[#E7E5E4] bg-white py-3 pl-12 pr-4 outline-none focus:ring-2 focus:ring-[#38BDF8]"
             />
           </label>
 
@@ -101,6 +101,7 @@ export default function App() {
     </main>
   );
 }
+
 
 
 
