@@ -7,6 +7,9 @@ import ProductCard from "./components/ProductCard";
 import ProductDetails from "./components/ProductDetails";
 import ErrorState from "./components/ErrorState";
 import EmptyState from "./components/EmptyState";
+import { ErrorBoundary } from "react-error-boundary";
+import Reviews from "./components/Reviews";
+import ReviewsErrorFallback from "./components/ReviewsErrorFallback";
 
 export default function App() {
   const [category, setCategory] = useState("all");
@@ -95,6 +98,12 @@ export default function App() {
       <footer className="border-t border-[#E7E5E4] py-6 text-center text-sm text-[#78716C]">
         <ShoppingBag className="mr-2 inline" size={16} />
         States Gallery � Week 9
+        <ErrorBoundary
+  FallbackComponent={ReviewsErrorFallback}
+  onReset={() => {}}
+>
+  <Reviews />
+</ErrorBoundary>
       </footer>
 
       <ProductDetails product={selectedProduct} onClose={() => setSelectedProduct(null)} />
