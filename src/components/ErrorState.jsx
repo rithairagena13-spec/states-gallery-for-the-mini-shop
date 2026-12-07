@@ -14,13 +14,14 @@ export default function ErrorState({ message, onRetry }) {
       </p>
       <button
         onClick={onRetry}
-        className="mt-5 inline-flex items-center gap-2 rounded-lg bg-[#78716C] px-5 py-3 font-semibold text-white hover:bg-[#171717]"
+        className="mt-5 inline-flex items-center gap-2 rounded-lg bg-[#38BDF8] px-5 py-3 font-semibold text-[#292524] hover:bg-[#171717]"
       >
         <RefreshCw size={16} /> Try again
       </button>
     </div>
   );
 }
+
 
 
 
